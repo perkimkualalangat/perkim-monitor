@@ -1,30 +1,5 @@
 [
   {
-    "at": "2026-11-14T06:41:33Z",
-    "score": 96,
-    "pass": 37,
-    "warn": 3,
-    "fail": 0,
-    "categories": {
-      "pautan": 100,
-      "data": 100,
-      "r2": 100,
-      "seo": 77,
-      "a11y": 99,
-      "prestasi": 93,
-      "deploy": 100,
-      "keselamatan": 100,
-      "teknikal": 100
-    },
-    "lighthouse": {
-      "Halaman Utama": 88,
-      "Aktiviti Cawangan": 86,
-      "Bahan Bacaan": 80
-    },
-    "sha": "bf990ff",
-    "duration_ms": 33667
-  },
-  {
     "at": "2026-11-14T12:30:27Z",
     "score": 94,
     "pass": 36,
@@ -2248,5 +2223,30 @@
     },
     "sha": "3e7b962",
     "duration_ms": 45755
+  },
+  {
+    "at": "2026-12-16T10:40:11Z",
+    "score": 95,
+    "pass": 36,
+    "warn": 4,
+    "fail": 0,
+    "categories": {
+      "pautan": 100,
+      "data": 100,
+      "r2": 100,
+      "seo": 77,
+      "a11y": 99,
+      "prestasi": 89,
+      "deploy": 100,
+      "keselamatan": 100,
+      "teknikal": 100
+    },
+    "lighthouse": {
+      "Halaman Utama": 75,
+      "Aktiviti Cawangan": 86,
+      "Bahan Bacaan": 80
+    },
+    "sha": "3e7b962",
+    "duration_ms": 42473
   }
 ]
